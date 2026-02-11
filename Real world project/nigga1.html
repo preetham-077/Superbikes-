@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SuperBikes World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #111;
+    color: white;
+}
+
+/* ===== Hero Section ===== */
+.hero {
+    height: 100vh;
+    background: linear-gradient(to right, #000000cc, #000000cc),
+    url('https://images.unsplash.com/photo-1609630875171-b1321377ee65') no-repeat center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 60px;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+}
+
+.hero p {
+    margin-top: 15px;
+    font-size: 20px;
+    color: #ccc;
+}
+
+/* ===== Bike Section ===== */
+.bike-section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.bike-section h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #ff3c00;
+}
+
+.bike-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+/* ===== Flip Card ===== */
+.card {
+    width: 300px;
+    height: 400px;
+    perspective: 1000px;
+}
+
+.card-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transition: transform 0.8s;
+    transform-style: preserve-3d;
+}
+
+.card:hover .card-inner {
+    transform: rotateY(180deg);
+}
+
+.card-front, .card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.card-front {
+    background: #222;
+}
+
+.card-front img {
+    width: 100%;
+    height: 70%;
+    object-fit: cover;
+}
+
+.card-front h3 {
+    padding: 15px;
+    font-size: 24px;
+}
+
+.card-back {
+    background: #ff3c00;
+    transform: rotateY(180deg);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    text-align: center;
+}
+
+.card-back h3 {
+    margin-bottom: 15px;
+}
+
+.card-back p {
+    font-size: 16px;
+}
+
+/* ===== Hover Glow Effect ===== */
+.card:hover {
+    transform: scale(1.05);
+    transition: 0.3s ease;
+}
+
+/* ===== Responsive ===== */
+@media(max-width: 768px) {
+    .hero h1 {
+        font-size: 40px;
+    }
+    .bike-container {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div>
+        <h1>ANEKAL ROADSTERS</h1>
+        <p>Experience Speed. Feel the Power.</p>
+    </div>
+</section>
+
+<!-- Bikes Section -->
+<section class="bike-section">
+    <h2>Top Superbikes</h2>
+    <div class="bike-container">
+
+        <!-- Bike 1 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="C:\Users\CAIAS-3F-LA-01\Desktop\kawasaki-ninja-h261a5ba444bbd9.jpg" alt="Kawasaki Ninja">
+                    <h3>Kawasaki Ninja H2</h3>
+                </div>
+                <div class="card-back">
+                    <h3>Ninja H2</h3>
+                    <p>Engine: 998cc Supercharged<br>
+                    Top Speed: 331 km/h<br>
+                    0-100 km/h: 2.5 sec</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bike 2 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="C:\Users\CAIAS-3F-LA-01\Desktop\2025-panigale-v468da47bb496a2 (1).jpg" alt="Ducati Panigale">
+                    <h3>Ducati Panigale V4</h3>
+                </div>
+                <div class="card-back">
+                    <h3>Panigale V4</h3>
+                    <p>Engine: 1103cc V4<br>
+                    Top Speed: 299 km/h<br>
+                    0-100 km/h: 2.8 sec</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bike 3 -->
+        <div class="card">
+            <div class="card-inner">
+                <div class="card-front">
+                    <img src="C:\Users\CAIAS-3F-LA-01\Desktop\s1000rr-right-front-three-quarter.JPG" alt="BMW S1000RR">
+                    <h3>BMW S1000RR</h3>
+                </div>
+                <div class="card-back">
+                    <h3>S1000RR</h3>
+                    <p>Engine: 999cc Inline-4<br>
+                    Top Speed: 303 km/h<br>
+                    0-100 km/h: 2.7 sec</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
